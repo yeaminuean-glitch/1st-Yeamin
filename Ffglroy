@@ -1,0 +1,35 @@
+GUILD_ID = "3107145721"
+GUILD_NAME = "1ST Yeamin"
+
+BOT_NAME = "1ST Yeamin Glory Bot"
+VERSION = "1.0.0"from config import GUILD_ID, GUILD_NAME, BOT_NAME, VERSION
+
+def show_bot():
+    print("=" * 40)
+    print(f"🔥 {BOT_NAME}")
+    print("=" * 40)
+    print(f"Guild Name : {GUILD_NAME}")
+    print(f"Guild ID   : {GUILD_ID}")
+    print(f"Version    : {VERSION}")
+    print("=" * 40)
+    print("1. Guild Information")
+    print("2. Glory Tracker")
+    print("3. Exit")
+
+    choice = input("Choose option: ")
+
+    if choice == "1":
+        print("Guild:", GUILD_NAME)
+        print("ID:", GUILD_ID)
+
+    elif choice == "2":
+        print("Glory tracking requires a verified game data API.")
+
+    elif choice == "3":
+        print("Bot Closed!")
+
+    else:
+        print("Invalid Option!")
+
+if __name__ == "__main__":
+    show_bot()
